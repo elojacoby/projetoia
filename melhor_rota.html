@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a3be972af9a73f793f0ca02a13192dc5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a3be972af9a73f793f0ca02a13192dc5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a3be972af9a73f793f0ca02a13192dc5 = L.map(
+                "map_a3be972af9a73f793f0ca02a13192dc5",
+                {
+                    center: [-25.47235, -51.92935],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b43f4bc18eee66dead80e17f92e4adeb = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b43f4bc18eee66dead80e17f92e4adeb.addTo(map_a3be972af9a73f793f0ca02a13192dc5);
+        
+    
+            var marker_99a5501f1f0119d66842a9927b8db232 = L.marker(
+                [-25.4284, -49.2733],
+                {
+}
+            ).addTo(map_a3be972af9a73f793f0ca02a13192dc5);
+        
+    
+            var icon_bd8522ed16e884e754ec513681d9965c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1624a43b466fb2331b7cffc3b7d44d8b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b30baa9912e4fbe917fe4717e883cc7 = $(`<div id="html_1b30baa9912e4fbe917fe4717e883cc7" style="width: 100.0%; height: 100.0%;">Curitiba</div>`)[0];
+                popup_1624a43b466fb2331b7cffc3b7d44d8b.setContent(html_1b30baa9912e4fbe917fe4717e883cc7);
+            
+        
+
+        marker_99a5501f1f0119d66842a9927b8db232.bindPopup(popup_1624a43b466fb2331b7cffc3b7d44d8b)
+        ;
+
+        
+    
+    
+                marker_99a5501f1f0119d66842a9927b8db232.setIcon(icon_bd8522ed16e884e754ec513681d9965c);
+            
+    
+            var marker_eb54f833ef59ece625dec9fca62ba563 = L.marker(
+                [-25.5163, -54.5854],
+                {
+}
+            ).addTo(map_a3be972af9a73f793f0ca02a13192dc5);
+        
+    
+            var icon_ecf5ab97c476c0a2717d7cd6d0a2a8a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cf3924695cbde77fe15bdc668ada6344 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1985634818092309aa4ec24433c0bb3 = $(`<div id="html_c1985634818092309aa4ec24433c0bb3" style="width: 100.0%; height: 100.0%;">Foz do Iguaçu</div>`)[0];
+                popup_cf3924695cbde77fe15bdc668ada6344.setContent(html_c1985634818092309aa4ec24433c0bb3);
+            
+        
+
+        marker_eb54f833ef59ece625dec9fca62ba563.bindPopup(popup_cf3924695cbde77fe15bdc668ada6344)
+        ;
+
+        
+    
+    
+                marker_eb54f833ef59ece625dec9fca62ba563.setIcon(icon_ecf5ab97c476c0a2717d7cd6d0a2a8a9);
+            
+    
+            var poly_line_92f3686b303d18fa83cf615b8d6c8a61 = L.polyline(
+                [[-25.4284, -49.2733], [-25.5163, -54.5854]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_a3be972af9a73f793f0ca02a13192dc5);
+        
+    
+            poly_line_92f3686b303d18fa83cf615b8d6c8a61.bindTooltip(
+                `<div>
+                     Melhor rota
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
